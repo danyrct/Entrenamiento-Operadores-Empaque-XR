@@ -1,0 +1,143 @@
+---
+title: Inicio
+nav_order: 1
+layout: null
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description | strip }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/landing.css' | relative_url }}">
+</head>
+<body>
+
+  <!-- ===== Barra de navegación ===== -->
+  <header class="nav">
+    <a class="logo" href="{{ '/' | relative_url }}">XR<span>·</span>EMPAQUE</a>
+    <input type="checkbox" id="menu" hidden>
+    <label for="menu" class="burger" aria-label="Abrir menú"><i></i><i></i><i></i></label>
+    <nav>
+      <a href="{{ '/docs/proyecto.html' | relative_url }}">Proyecto</a>
+      <a href="{{ '/docs/linea/' | relative_url }}">Línea</a>
+      <a href="{{ '/docs/modulos/' | relative_url }}">Módulos</a>
+      <a href="{{ '/docs/interaccion.html' | relative_url }}">Interacción</a>
+      <a href="{{ '/docs/evaluacion.html' | relative_url }}">Resultados</a>
+      <a href="{{ '/bitacora/' | relative_url }}">Bitácora</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker"><span class="dot azul"></span>Proyecto Terminal · Universidad Iberoamericana</p>
+      <h1>Entrenamiento<br><span class="grad">XR</span> para operadores</h1>
+      <p class="roles">
+        <span class="c-naranja">Realidad mixta</span> ·
+        <span class="c-verde">Línea de empaque</span> ·
+        <span class="c-amarillo">Seguimiento de manos</span>
+      </p>
+      <p class="lead">Un simulador para aprender a operar y resolver fallas en una línea de empaque de snacks, usando solo las manos y sin detener la producción real.</p>
+      <div class="btns">
+        <a class="btn btn-azul" href="#video">Ver demo</a>
+        <a class="btn btn-borde" href="{{ '/docs/modulos/' | relative_url }}">Explorar módulos</a>
+      </div>
+      <div class="destacados">
+        <a href="{{ '/docs/modulos/modulo2.html' | relative_url }}" class="destacado">
+          <small>Módulo 2</small><strong>5 fallas reales, paso a paso →</strong>
+        </a>
+        <a href="{{ '/docs/interaccion.html' | relative_url }}" class="destacado">
+          <small>Interacción</small><strong>Todo con las manos, sin controles →</strong>
+        </a>
+      </div>
+    </div>
+    <!-- Pon tu imagen en assets/img/hero.jpg (captura de la línea en el visor) -->
+    <div class="hero-img media" style="--img:url('{{ '/assets/img/hero.jpg' | relative_url }}')"></div>
+  </section>
+  <div class="franja"></div>
+
+  <!-- ===== El proyecto ===== -->
+  <section class="bloque">
+    <div class="media" style="--img:url('{{ '/assets/img/proyecto.jpg' | relative_url }}')"></div>
+    <div class="texto">
+      <p class="etiqueta c-azul">01 · El proyecto</p>
+      <h2>Capacitar sin detener la línea</h2>
+      <p>Entrenar a un operador directamente en la línea de empaque implica paros, merma y riesgos. Este proyecto traslada esa capacitación a un entorno de realidad mixta, donde el operador practica la operación normal y la solución de fallas tantas veces como necesite.</p>
+      <a class="mas" href="{{ '/docs/proyecto.html' | relative_url }}">Conocer el proyecto →</a>
+    </div>
+  </section>
+
+  <!-- ===== La línea ===== -->
+  <section class="seccion">
+    <p class="etiqueta c-naranja">02 · La línea virtual</p>
+    <h2>Cuatro equipos, un flujo real</h2>
+    <div class="tarjetas cuatro">
+      <a class="tarjeta b-azul" href="{{ '/docs/linea/pesadora.html' | relative_url }}">
+        <span class="num">01</span><h3>Pesadora</h3><p>Multicabezal Ishida. Dosifica el producto hacia la envasadora.</p>
+      </a>
+      <a class="tarjeta b-naranja" href="{{ '/docs/linea/vffs.html' | relative_url }}">
+        <span class="num">02</span><h3>VFFS</h3><p>Inspira Series. Forma, llena y sella cada bolsa.</p>
+      </a>
+      <a class="tarjeta b-verde" href="{{ '/docs/linea/seal-checker.html' | relative_url }}">
+        <span class="num">03</span><h3>Seal Checker</h3><p>Ishida TSC-AC. Detecta fugas y rechaza bolsas.</p>
+      </a>
+      <a class="tarjeta b-amarillo" href="{{ '/docs/linea/guacp.html' | relative_url }}">
+        <span class="num">04</span><h3>GUACP</h3><p>ACP-700. Encajona las bolsas terminadas.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Módulos ===== -->
+  <section class="bloque invertido">
+    <div class="media" style="--img:url('{{ '/assets/img/modulos.jpg' | relative_url }}')"></div>
+    <div class="texto">
+      <p class="etiqueta c-verde">03 · Módulos</p>
+      <h2>De la corrida perfecta a la evaluación</h2>
+      <ol class="pasos">
+        <li><strong>Corrida perfecta.</strong> Conocer la línea, las HMI y el SCADA.</li>
+        <li><strong>Solución de fallas.</strong> Una alarma avisa del problema y la guía visual lleva al operador hasta resolverlo.</li>
+        <li><strong>Evaluación.</strong> Las mismas fallas, con ayudas limitadas y puntaje.</li>
+      </ol>
+      <a class="mas" href="{{ '/docs/modulos/' | relative_url }}">Ver los módulos →</a>
+    </div>
+  </section>
+
+  <!-- ===== Video ===== -->
+  <section class="seccion" id="video">
+    <p class="etiqueta c-amarillo">04 · Demo</p>
+    <h2>Míralo en acción</h2>
+    <div class="video">
+      <!-- Cambia ID_DEL_VIDEO por el código de tu video de YouTube -->
+      <iframe src="https://www.youtube.com/embed/ID_DEL_VIDEO" title="Demo del entrenamiento" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- ===== Cifras ===== -->
+  <section class="cifras">
+    <div><strong class="c-azul">4</strong><span>equipos simulados</span></div>
+    <div><strong class="c-naranja">3</strong><span>módulos de entrenamiento</span></div>
+    <div><strong class="c-verde">5</strong><span>fallas guiadas</span></div>
+    <div><strong class="c-amarillo">500</strong><span>puntos posibles</span></div>
+  </section>
+
+  <!-- ===== Pie ===== -->
+  <footer class="pie">
+    <div class="franja"></div>
+    <div class="pie-in">
+      <a class="logo" href="{{ '/' | relative_url }}">XR<span>·</span>EMPAQUE</a>
+      <nav>
+        <a href="https://github.com/danyrct">GitHub</a>
+        <a href="https://www.linkedin.com/">LinkedIn</a>
+        <a href="https://www.youtube.com/">YouTube</a>
+      </nav>
+      <p>© 2026 Daniela Colin · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
