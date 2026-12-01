@@ -7,8 +7,6 @@ nav_order: 4
 
 El entrenamiento usa seguimiento de manos (XR Hands). Los controles quedan solo de respaldo: el gatillo funciona como pellizco y el grip como puño.
 
-![Menú de la palma]({{ "/assets/images/menu-palma.gif" | relative_url }})
-
 ## Gestos
 
 | Acción | Gesto |
@@ -29,5 +27,3 @@ En cada paso, la guía señala lo que hay que usar:
 - **Haz de luz vertical** para ubicarlo desde lejos.
 - **Letrero flotante** con la instrucción ("Toma el paño").
 - **Indicador en el borde de la visión** cuando el objetivo no está a la vista ("Voltea a la derecha · 3 m").
-
-![Guía visual]({{ "/assets/images/guia-visual.png" | relative_url }})
