@@ -1,0 +1,16 @@
+// Paleta del proyecto: #4a7ff7 · #f58025 · #a1d827 · #f5d54d
+@import "./color_schemes/light";
+
+$azul: #4a7ff7;
+$azul-texto: #2f66e0;   // mismo azul, un poco más oscuro para que el texto se lea bien
+$naranja: #f58025;
+$verde: #a1d827;
+$amarillo: #f5d54d;
+
+$link-color: $azul-texto;
+$btn-primary-color: $azul;
+$sidebar-color: #f7f9ff;
+$border-color: #e3e8f5;
+$table-background-color: #ffffff;
+$feedback-color: #eef3fe;
+$search-result-preview-color: #5c5f66;
