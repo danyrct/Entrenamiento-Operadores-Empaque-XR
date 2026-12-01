@@ -3,8 +3,8 @@ description: >-
   Simulador de entrenamiento en realidad virtual para operadores de una línea
   de empaque de snacks (VFFS, pesadora, Seal Checker y GUACP).
 # Cambia estas dos líneas por tu usuario y el nombre del repositorio
-url: "https://TU-USUARIO.github.io"
-baseurl: "/vr-entrenamiento-empaque"
+url: "https://danyrct.github.io"
+baseurl: "/Entrenamiento-Operadores-Empaque-XR"
 
 remote_theme: just-the-docs/just-the-docs
 plugins:
