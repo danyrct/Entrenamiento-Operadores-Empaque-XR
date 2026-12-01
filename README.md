@@ -1,4 +1,4 @@
-# Entrenamiento VR · Línea de Empaque
+# Entrenamiento XR · Línea de Empaque
 
 Simulador de entrenamiento en realidad mixta para operadores de una línea de empaque de snacks. Se usa con las manos, mediante seguimiento de manos.
 Interacción con máquinas:
