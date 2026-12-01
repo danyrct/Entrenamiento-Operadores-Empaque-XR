@@ -24,7 +24,7 @@ Simulador inmersivo para aprender a operar y resolver fallas en una línea de em
 
 ## Estado del proyecto
 
-- **Autor:** TU NOMBRE
+- **Autor:** Daniela Colin.
 - **Asesor:** NOMBRE DEL ASESOR
 - **Institución:** TU UNIVERSIDAD — Tesis de licenciatura/maestría, 2026
 - **Objetivo:** reducir el tiempo de capacitación y los riesgos de entrenar en la línea real, enseñando la operación y la solución de fallas de cuatro equipos de empaque en un entorno virtual seguro.
