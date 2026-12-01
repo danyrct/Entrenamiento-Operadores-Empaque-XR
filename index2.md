@@ -1,19 +1,14 @@
 ---
-title: Inicio
+title: Módulos
 layout: home
-nav_order: 1
+nav_order: 2
 ---
 
-# Simulación de línea de empaquetado en realidad mixta para entrenamiento de operadores
+# Módulos
 
-Este documento documenta el diseño, desarrollo y pruebas piloto de la simulación de una línea de empaquetado para el entrenamiento o cpacitación de operadores de una línea de empaquetado
-
----
-
-## Estado del proyecto
-- **Autor:** Daniela Colin.
-- **Objetivo:** Desarrollar una herramienta tecnológica que permita impartir un entrenamiento con realidad mixta para operadores donde puedan aprender de las fallas operativas más comunes en la línea de empaque para reducir los tiempos de fallas operativas en empaquetado.
-  
+Se establecen 3 módulos en el funcionamiento del Entrenamiento
+- Corrida perfecta: Se le enseña al ususario la línea de empaquetado, HMI, SCADA con el fin de que se familiarice con el entorno.
+- Solución de fallas: Se encuentra el usuario en el entorno sonará una alarma para hacerle saber al operador que algo esta fallando además por indicadores visuales se le guía en como encontrar la falla y resolverla con un set de instrucciones y el SCADA para obtener métricas rápidas del estado de la línea
 ---
 
 ## Wireframe
