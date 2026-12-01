@@ -1,8 +1,7 @@
-title: Entrenamiento VR · Línea de Empaque
+title: Entrenamiento XR · Línea de Empaque
 description: >-
   Simulador de entrenamiento en realidad virtual para operadores de una línea
   de empaque de snacks (VFFS, pesadora, Seal Checker y GUACP).
-# Cambia estas dos líneas por tu usuario y el nombre del repositorio
 url: "https://danyrct.github.io"
 baseurl: "/Entrenamiento-Operadores-Empaque-XR"
 
@@ -11,23 +10,24 @@ plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
 
-color_scheme: dark
+color_scheme: empaque
 search_enabled: true
 heading_anchors: true
 
 # Diagramas Mermaid dentro del Markdown
 mermaid:
   version: "10.9.1"
-
+  
 aux_links:
-  "Video demo":
-    - "https://www.youtube.com/"
+  "Bitácora del proyecto":
+    - "/Entrenamiento-Operadores-Empaque-XR/bitacora/"
+aux_links_new_tab: false
 
 back_to_top: true
 back_to_top_text: "Volver arriba"
 
 footer_content: >-
-  Copyright &copy; 2026 TU NOMBRE. Todos los derechos reservados.
+  Copyright &copy; 2026 Daniela Colin. Todos los derechos reservados.
   El contenido se muestra solo para consulta; no se permite su copia ni reutilización.
 
 callouts:
@@ -41,5 +41,3 @@ callouts:
 exclude:
   - README.md
   - LICENSE
-  - Gemfile
-  - Gemfile.lock
