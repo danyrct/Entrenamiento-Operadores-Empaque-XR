@@ -5,10 +5,8 @@ nav_order: 1
 ---
 
 # Entrenamiento en realidad virtual para operadores de empaque
-{: .fs-9 }
 
-Simulador inmersivo para aprender a operar y resolver fallas en una línea de empaque de snacks, usando solo las manos, sin detener la producción real.
-{: .fs-6 .fw-300 }
+Simulador inmersivo para aprender a operar y resolver fallas en una línea de empaque, usando solo las manos, sin detener la producción real.
 
 [Ver los módulos](docs/modulos/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Video demo](https://www.youtube.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
