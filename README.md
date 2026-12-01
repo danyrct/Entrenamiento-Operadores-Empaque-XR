@@ -9,8 +9,6 @@ Interacción con máquinas:
 
 **Sitio del proyecto:** https://danyrct.github.io/Entrenamiento-Operadores-Empaque-XR/
 
-![Demo](assets/images/demo.gif)
-
 ## Contenido
 - Línea virtual con 4 equipos, pantallas HMI, torretas, paros de emergencia y LOTO
 - Módulos
