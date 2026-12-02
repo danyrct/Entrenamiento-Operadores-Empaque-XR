@@ -17,6 +17,8 @@ flowchart LR
     S -->|bolsas buenas| G[GUACP]
     S -->|rechazos| D[(Desperdicio)]
 ```
+![Diagrama general de línea de empaque]({{ "/assets/img/linea_general.png" | relative_url }})
+
 
 | Torreta | Significado |
 |:--|:--|
