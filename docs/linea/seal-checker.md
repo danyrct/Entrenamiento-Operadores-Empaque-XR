@@ -1,10 +1,10 @@
 ---
-title: Seal Checker
+title: Verificador de Aire
 parent: Línea de empaque
 nav_order: 3
 ---
 
-# Seal Checker · Ishida TSC-AC
+# Verificador de Aire · Seal Checker Ishida TSC-AC
 
 Verifica el sellado de cada bolsa y rechaza las que tienen fuga. Recibe las bolsas por la **Banda J**, cuyo ángulo se ajusta con una palanca (valor correcto: 45°, palanca vertical).
 
