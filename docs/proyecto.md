@@ -47,7 +47,7 @@ El sistema se divide en tres partes:
 2. **Línea virtual**: los cuatro equipos con sus pantallas HMI, torretas, paros de emergencia y LOTO.
 3. **Evaluación**: los pasos de cada falla, las acciones inseguras y el puntaje final.
 
-![Vista general de la línea]({{ "/assets/images/linea-general.png" | relative_url }})
+![Vista general de la línea]({{ "/assets/img/linea-general.png" | relative_url }})
 <!-- Reemplaza con una captura real de tu escena -->
 
 ---
