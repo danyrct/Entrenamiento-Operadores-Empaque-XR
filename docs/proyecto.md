@@ -8,14 +8,14 @@ nav_order: 2
 ## Estado del proyecto
 
 - **Autora:** Daniela Colin
-- **Asesor:** NOMBRE DEL ASESOR
+- **Asesores:** Huber Girón, Joel Arango
 - **Institución:** Universidad Iberoamericana — Proyecto Terminal, Otoño 2026
-- **Objetivo:** reducir el tiempo de capacitación y los riesgos de entrenar en la línea real, enseñando la operación y la solución de fallas de cuatro equipos de empaque en un entorno virtual seguro.
+- **Objetivo:** Reducir el tiempo de capacitación y los riesgos de entrenar en la línea real, enseñando la operación y la solución de fallas de cuatro equipos de empaque en un entorno virtual seguro.
 - **Tecnologías clave:** Unity, XR Interaction Toolkit, XR Hands (seguimiento de manos), Meta Quest.
 
 ---
 
-## Diagrama a bloques
+## Wireframe
 
 ```mermaid
 flowchart LR
