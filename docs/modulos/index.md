@@ -16,7 +16,7 @@ El entrenamiento tiene 3 módulos:
 
 ## Wireframe
 
-![Wireframe general del proyecto]({{ "/assets/img/wireframe_completo.png" | relative_url }})
+![Wireframe general del proyecto]({{ "/assets/img/wireframe.png" | relative_url }})
 
 Se inicia con un menú donde el usuario escribe su nombre y elige el módulo que quiere ejecutar.
 
