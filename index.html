@@ -56,12 +56,16 @@ layout: null
         </a>
       </div>
     </div>
-    <!-- Pon tu imagen en assets/img/hero.jpg (captura de la línea en el visor) -->
-    <div class="hero-img media" style="--img:url('{{ '/assets/img/hero.jpg' | relative_url }}')"></div>
+    <div class="hero-img media">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto"
+             poster="{{ '/assets/img/linea.jpg' | relative_url }}">
+        <source src="{{ '/assets/videos/linea-modelado.mp4' | relative_url }}" type="video/mp4">
+      </video>
+    </div>
   </section>
   <div class="franja"></div>
 
-  <!-- ===== El proyecto ===== -->
+  <!-- ===== Proyecto ===== -->
   <section class="bloque">
     <div class="media" style="--img:url('{{ '/assets/img/proyecto.jpg' | relative_url }}')"></div>
     <div class="texto">
